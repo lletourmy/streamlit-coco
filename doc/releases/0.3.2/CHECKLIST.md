@@ -29,11 +29,11 @@ Patch cut of [`0.3.1`](../0.3.1/CHECKLIST.md): diagrams in the window. Outreach 
 
 Follow [`doc/deployment/publish.md`](../../deployment/publish.md).
 
-- [ ] Merge into `-dev` `main`
-- [ ] Public sync to `lletourmy/streamlit-coco`; CI and Security green
-- [ ] Tag `v0.3.2` (annotated); the Release workflow succeeds
-- [ ] GitHub Release has the wheel, the sdist and the SBOM; PyPI lists 0.3.2
-- [ ] Mirrored on `DevoteamSP/streamlit-coco`
+- [x] On `-dev` `main` (`ff6ffa6`, `cf3e287`; not yet pushed to the dev remote)
+- [x] Public sync to `lletourmy/streamlit-coco` (`719c528` "Release 0.3.2"); CI and Security green
+- [x] Tag `v0.3.2` (annotated); the Release workflow succeeds
+- [x] GitHub Release has the wheel, the sdist and the SBOM; PyPI lists 0.3.2
+- [x] Mirrored on `DevoteamSP/streamlit-coco` (2026-12-12, `0d9f0bc`, tag `v0.3.2`; CI, Security and Release green; no PyPI upload, still two files)
 
 ## 4. Outreach (optional for a patch)
 
@@ -43,9 +43,9 @@ Follow [`doc/deployment/publish.md`](../../deployment/publish.md).
 
 | Channel | URL | Date |
 | --- | --- | --- |
-| GitHub Release | | |
-| PyPI | | |
-| GitHub Release (DevoteamSP mirror) | | |
+| GitHub Release | https://github.com/lletourmy/streamlit-coco/releases/tag/v0.3.2 | 2026-12-12 |
+| PyPI | https://pypi.org/project/streamlit-coco/0.3.2/ | 2026-12-12 |
+| GitHub Release (DevoteamSP mirror) | https://github.com/DevoteamSP/streamlit-coco/releases/tag/v0.3.2 | 2026-12-12 |
 | LinkedIn | | |
 
 ## 5. Sign-off
